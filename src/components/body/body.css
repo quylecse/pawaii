@@ -1,0 +1,83 @@
+.hero {
+    height: 740px;
+    display: flex;
+    background-color: #E9E7E6;
+    padding: 0 100px 0;
+    align-items: center;
+
+}
+
+.hero__img {
+    height: 100%;
+}
+
+.hero__content {
+    display: flex;
+    flex-direction: column;
+    gap: 25px;
+    margin: auto;
+}
+
+.hero__title {
+    margin: 20px;
+    font-family: "Homemade Apple";
+    font-weight: 400;
+    font-size: 28px;
+    line-height: 100%;
+}
+
+.hero__desc {
+    font-family: 'Courier New', Courier, monospace;
+    font-weight: 400;
+    font-size: 28px;
+    line-height: 100%;
+    margin: 20px;
+}
+
+.mission {
+    display: flex;
+    flex-direction: column;
+    margin: 0 100px;
+    border: #0f0f0f solid;
+    height: 250px;
+    padding: 50px;
+    justify-content: center;
+}
+
+.mission__title {
+    font-family: "Lexend";
+    font-weight: 700;
+    font-size: 24px;
+    text-transform: uppercase;
+    color: #EF1893;
+}
+
+.mission__sub-title {
+    font-family: "Lexend";
+    font-weight: 400;
+    font-size: 32px;
+    margin-top: 25px;
+}
+
+.mission__desc {
+    font-family: "Lexend";
+    font-weight: 300;
+    font-size: 26px;
+    margin-top: 25px;
+    padding: 0 100px;
+}
+
+.products {
+    margin-top: 150px;
+}
+
+.products h2 {
+    display: flex;
+    font-family: "Lexend";
+    font-weight: 700;
+    font-size: 60px;
+    text-transform: uppercase;
+    color: #000000;
+    justify-content: center;
+
+}

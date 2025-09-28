@@ -1,4 +1,9 @@
-.top-bar {
+header {
+    display: flex;
+    flex-direction: column;
+}
+
+.topbar {
     display: flex;
     align-items: center;
     /* Căn giữa tất cả các mục con theo chiều dọc */
@@ -61,4 +66,10 @@ nav {
     width: 25px;
     height: 25px;
 
+}
+
+.today {
+    font-family: Lexend, sans-serif;
+    margin-left: auto;
+    padding-right: 140px;
 }

@@ -1,0 +1,64 @@
+.top-bar {
+    display: flex;
+    align-items: center;
+    /* Căn giữa tất cả các mục con theo chiều dọc */
+    height: 150px;
+    background-color: #ffffff;
+    /* Hoặc bạn có thể thử một màu đỏ không trong suốt để thấy rõ hơn */
+    /* background-color: #ff0e0e; */
+}
+
+#logo {
+
+    width: 161px;
+    height: 50px;
+    padding-left: 140px;
+}
+
+#slogan {
+    color: #EF1893;
+    font-family: 'Homemade Apple';
+    font-weight: 400;
+    font-style: normal;
+    font-size: 16px;
+    line-height: 100%;
+    letter-spacing: 0%;
+    padding-left: 20px;
+
+}
+
+.nav-link {
+    font-family: Lexend, sans-serif;
+    /* Thêm font dự phòng */
+    font-weight: 700;
+    font-size: 18px;
+    line-height: 1;
+    /* line-height: 100% tương đương line-height: 1 */
+    text-decoration: none;
+    /* Bỏ gạch chân mặc định của link */
+    color: #020202;
+    /* Thêm màu cho chữ */
+}
+
+.nav-link+.nav-link::before {
+    content: '/';
+    padding-right: 24px;
+}
+
+nav {
+    display: flex;
+    align-items: center;
+    /* Căn giữa các mục con theo chiều dọc */
+    gap: 24px;
+    /* Thêm khoảng cách giữa các mục */
+    margin-left: auto;
+    /* Đẩy thanh nav sang bên phải */
+    padding-right: 140px;
+}
+
+#cart {
+    margin-left: 140px;
+    width: 25px;
+    height: 25px;
+
+}
